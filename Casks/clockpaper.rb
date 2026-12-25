@@ -1,6 +1,6 @@
 cask "clockpaper" do
-  version "1.0.1"
-  sha256 "056aad355d71b658e4370eba5290c9f2ebc82f5c813003f9579c94f95c6ce6ef"
+  version "1.0.2"
+  sha256 "d1a791b55218273e944733c84ac4c94f5043fbb9f97a3c495a2286969e5cf54b"
 
   url "https://github.com/cheerlessDreamer/clockpaper/releases/download/v#{version}/Clockpaper.dmg"
   name "Clockpaper"
