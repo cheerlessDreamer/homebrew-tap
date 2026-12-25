@@ -8,7 +8,7 @@ cask "clockpaper" do
   homepage "https://github.com/cheerlessDreamer/clockpaper"
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Clockpaper.app"
 
